@@ -10,6 +10,9 @@ Full blueprints for four Muse Spaces, each with a paste-ready prompt. Hand one t
 - [Build Specs: All My Spaces + Daily Posts](build-specs-all-my-spaces-and-daily-posts.md) — Prompt C (static hub — every card opens in a **new tab** via an absolute link) and Prompt D (fullstack digest ledger — HTML files live *inside* the Space and open in an in-page reader, **not** as links)
 - [How to Build Wonton Work](howto-wonton-work.md) — a crew of dumpling bot jobs: Instructions / Memory / Skills, draft → Deploy, one numbered list report (Prompt E) 🥟
 - [How to Build a Local RAG Over Your Own Notes](howto-local-rag-over-your-notes.md) — chunk, embed, and query your own Markdown notes fully locally, with cited sources 🔍
+- [Build Spec: Tabbed Start Page](build-spec-tabbed-start-page.md) — all your link pages as tabs in one Space, movable blocks, counts verified against the source 🧭
+- [Build Spec: RSS News Feed From Your OPML](build-spec-rss-news-feed-from-opml.md) — your OPML export becomes a daily news Space: last 24h only, your groups, dead feeds labeled 📰
+- [Build Spec: Web-Tools Toolbox](build-spec-web-tools-toolbox.md) — JSON, JWT, regex, hash, CIDR, QR and more in one static Space — nothing you paste leaves the page 🧰
 
 ## Paste-ready prompts & templates
 
@@ -23,4 +26,6 @@ Steal these as-is — each one is a complete prompt or template with a short "wh
 - [Prompt: The Weekly System Audit](prompt-weekly-system-audit.md) — a police-job audit for your whole AI setup 🛡️
 - [Prompt: Privacy-Gated Summaries](prompt-privacy-gated-summaries.md) — scan before you summarize: counts only, flagged items never read 🔒
 - [Prompt: Daily Honest Notes](prompt-daily-honest-notes.md) — an honest daily note from your AI, with an immutability rule 📓
+- [Prompt: Build a Per-Channel Writing-Voice Profile](prompt-per-channel-writing-voice-profile.md) — your real sent messages, studied per channel, become the drafting rules ✍️
+- [Prompt: Recurring Briefing Liveness Pass + Episode Memory](prompt-recurring-briefing-liveness-pass.md) — re-verify every item is still live before each episode; remember what past episodes covered 🔁
 - [Template: Standing Instructions](template-standing-instructions.md) — a personality doc + an operating-rules doc for your AI 🧭
