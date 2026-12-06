@@ -13,6 +13,9 @@ Full blueprints for four Muse Spaces, each with a paste-ready prompt. Hand one t
 - [Build Spec: Tabbed Start Page](build-spec-tabbed-start-page.md) — all your link pages as tabs in one Space, movable blocks, counts verified against the source 🧭
 - [Build Spec: RSS News Feed From Your OPML](build-spec-rss-news-feed-from-opml.md) — your OPML export becomes a daily news Space: last 24h only, your groups, dead feeds labeled 📰
 - [Build Spec: Web-Tools Toolbox](build-spec-web-tools-toolbox.md) — JSON, JWT, regex, hash, CIDR, QR and more in one static Space — nothing you paste leaves the page 🧰
+- [Build Spec: Ask Q&A Over Your Own News Feed](build-spec-ask-qa-news-feed.md) — an Ask button on every article; researched answers delivered back to the card, async and sourced ❓
+- [How to Export All Your AI Chats](howto-export-all-ai-chats.md) — your own complete chat archive: watermark-driven incremental exports + a usage guard on the backfill 💾
+- [How to Prototype in a Space, Then Ship It Standalone](howto-prototype-in-a-space-ship-standalone.md) — prototype with sample data, freeze the design, hand over a package anyone can run 🚀
 
 ## Paste-ready prompts & templates
 
@@ -28,4 +31,5 @@ Steal these as-is — each one is a complete prompt or template with a short "wh
 - [Prompt: Daily Honest Notes](prompt-daily-honest-notes.md) — an honest daily note from your AI, with an immutability rule 📓
 - [Prompt: Build a Per-Channel Writing-Voice Profile](prompt-per-channel-writing-voice-profile.md) — your real sent messages, studied per channel, become the drafting rules ✍️
 - [Prompt: Recurring Briefing Liveness Pass + Episode Memory](prompt-recurring-briefing-liveness-pass.md) — re-verify every item is still live before each episode; remember what past episodes covered 🔁
+- [Prompt: Make Pause / Done Actually Stop the Assistant](prompt-pause-done-stop-the-assistant.md) — Pause/Done as operations on the actual jobs and reminders, verified — no zombie pings ⏸️
 - [Template: Standing Instructions](template-standing-instructions.md) — a personality doc + an operating-rules doc for your AI 🧭
