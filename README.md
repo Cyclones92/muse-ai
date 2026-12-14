@@ -61,6 +61,13 @@ New topic? New folder under `guides/`. One topic, one folder, no mercy for clutt
 | [Prompt: Make Pause / Done Actually Stop the Assistant](guides/muse-ai/prompt-pause-done-stop-the-assistant.md) | Muse / AI 🤖 | Pause and Done as real operations: hunt down every job and reminder tied to a project, change them, and verify — no zombie pings ⏸️ |
 | [Template: Standing Instructions](guides/muse-ai/template-standing-instructions.md) | Muse / AI 🤖 | Give your AI a personality doc + an operating-rules doc, so it works your way every session 🧭 |
 | [How to set up SSH key login](guides/linux/ssh-key-login.example.md) | Linux 🐧 | Ditch the password, keep the keys — a quick example guide in the house format |
+| [How to Sync a Second-Brain Notes Vault Both Ways](guides/homelab/howto-bidirectional-second-brain-sync.md) | Homelab 🏠 | Two-way sync of a Markdown vault between PC and server — three-way merge, deletions propagate, conflicts kept as copies, watcher with review-and-ack 🔄 |
+| [How to Build a Tiny Android Chat Client for Your Local LLM](guides/homelab/howto-android-chat-client-local-llm.md) | Homelab 🏠 | A minimal phone client for your own model server — streaming answers, a calm thinking indicator, one-tap model loading 📱 |
+| [Prompt: Never Copy Last Week's Report](guides/muse-ai/prompt-never-copy-last-weeks-report.md) | Muse / AI 🤖 | A freshness rule for recurring reports — re-verify live every run, last report is a checklist only, unchecked means UNVERIFIED 📋 |
+| [Prompt: Fix Garbled Names in Transcript Summaries](guides/muse-ai/prompt-fix-garbled-names-transcripts.md) | Muse / AI 🤖 | A verification pass on names and attributions in AI transcript summaries — garbles flagged, never silently trusted 🗣️ |
+| [Prompt: Photo to Printable Build Blueprint](guides/muse-ai/prompt-photo-to-build-blueprint.md) | Muse / AI 🤖 | One photo of a wooden build becomes a printable sheet — diagram, cut list, tools, steps, scaling notes 📸 |
+| [Prompt: Color-Coded Inbox Summarizer](guides/muse-ai/prompt-color-coded-inbox-summarizer.md) | Muse / AI 🤖 | Every thread color-coded — flagged, needs-reply, ticket, FYI — with detailed summaries and paginated batches 🎨 |
+| [How to Build a Needs-a-Response Triage Sheet](guides/muse-ai/howto-needs-a-response-triage-sheet.md) | Muse / AI 🤖 | One consolidated sheet of everything awaiting your response — swept from every channel, closable in one sitting 📋 |
 
 ## ✍️ Writing a guide?
 

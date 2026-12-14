@@ -33,3 +33,9 @@ Steal these as-is — each one is a complete prompt or template with a short "wh
 - [Prompt: Recurring Briefing Liveness Pass + Episode Memory](prompt-recurring-briefing-liveness-pass.md) — re-verify every item is still live before each episode; remember what past episodes covered 🔁
 - [Prompt: Make Pause / Done Actually Stop the Assistant](prompt-pause-done-stop-the-assistant.md) — Pause/Done as operations on the actual jobs and reminders, verified — no zombie pings ⏸️
 - [Template: Standing Instructions](template-standing-instructions.md) — a personality doc + an operating-rules doc for your AI 🧭
+
+- [Prompt: Never Copy Last Week's Report](prompt-never-copy-last-weeks-report.md) — freshness rule for recurring reports: re-verify live, unchecked = UNVERIFIED 📋
+- [Prompt: Fix Garbled Names in Transcript Summaries](prompt-fix-garbled-names-transcripts.md) — a name-and-attribution verification pass for transcript summaries 🗣️
+- [Prompt: Photo to Printable Build Blueprint](prompt-photo-to-build-blueprint.md) — a photo of a wooden build becomes a printable build sheet with a cut list 📸
+- [Prompt: Color-Coded Inbox Summarizer](prompt-color-coded-inbox-summarizer.md) — every inbox thread color-coded, detailed summaries, paginated batches 🎨
+- [How to Build a Needs-a-Response Triage Sheet](howto-needs-a-response-triage-sheet.md) — one sheet of everything awaiting your response, triaged in a single sitting 📋
